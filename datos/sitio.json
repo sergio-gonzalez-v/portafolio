@@ -22,17 +22,52 @@
       "titulo": "Auditoría de contactabilidad y matriz de veracidad Siebel",
       "problema": "Por qué clientes que tienen la App igual llaman al canal asistido.",
       "secciones": [
-        ["Contexto y problema", ["Entel quería entender qué empuja a los clientes desde la App hacia el canal asistido y qué parte de ese contacto se podía evitar."]],
-        ["Mi rol y qué hice", ["Analicé una muestra de registros reales de contactos en Siebel, construí una matriz de veracidad de la data y propuse 4 quick wins."]],
-        ["Proceso y evidencia", ["Muestra de N=602 registros reales · cruce entre motivo de contacto y capacidad de autogestión en la App · prompts estructurados en IA (Gemini) para cruzar datos y sintetizar los textos de los tickets."]]
+        [
+          "Contexto y problema",
+          [
+            "Entel quería entender qué empuja a los clientes desde la App hacia el canal asistido y qué parte de ese contacto se podía evitar."
+          ]
+        ],
+        [
+          "Mi rol y qué hice",
+          [
+            "Analicé una muestra de registros reales de contactos en Siebel, construí una matriz de veracidad de la data y propuse 4 quick wins."
+          ]
+        ],
+        [
+          "Proceso y evidencia",
+          [
+            "Muestra de N=602 registros reales · cruce entre motivo de contacto y capacidad de autogestión en la App · prompts estructurados en IA (Gemini) para cruzar datos y sintetizar los textos de los tickets."
+          ]
+        ]
       ],
       "metricas": [
-        {"valor": "50,7 %", "descripcion": "de los llamados técnicos derivan desde la App a un canal asistido (N=602)", "tipo": "investigacion", "tarjeta": true},
-        {"valor": "35,8 %", "descripcion": "se explica por falta de autogestión comercial en la App", "tipo": "investigacion"},
-        {"valor": "24 %", "descripcion": "de los registros tenía data genérica (14 %) o incorrecta (10 %)", "tipo": "investigacion"},
-        {"valor": "18 %", "descripcion": "de las llamadas serían evitables con los 4 quick wins", "tipo": "proyeccion", "tarjeta": true}
+        {
+          "valor": "50,7 %",
+          "descripcion": "de los llamados técnicos derivan desde la App a un canal asistido (N=602)",
+          "tipo": "investigacion",
+          "tarjeta": true
+        },
+        {
+          "valor": "35,8 %",
+          "descripcion": "se explica por falta de autogestión comercial en la App",
+          "tipo": "investigacion"
+        },
+        {
+          "valor": "24 %",
+          "descripcion": "de los registros tenía data genérica (14 %) o incorrecta (10 %)",
+          "tipo": "investigacion"
+        },
+        {
+          "valor": "18 %",
+          "descripcion": "de las llamadas serían evitables con los 4 quick wins",
+          "tipo": "proyeccion",
+          "tarjeta": true
+        }
       ],
-      "aprendizaje": ["En la data había que mirar dos veces para llegar a la causa raíz: muchos contactos estaban tipificados distinto a lo que decían los literales de los usuarios."]
+      "aprendizaje": [
+        "En la data había que mirar dos veces para llegar a la causa raíz: muchos contactos estaban tipificados distinto a lo que decían los literales de los usuarios."
+      ]
     },
     {
       "id": "entel-autoservicio-ia",
@@ -42,19 +77,50 @@
       "subtitulo": "Diseñado, sin resultados medidos publicables",
       "problema": "Los dos motivos que más llevan a los clientes a llamar, la boleta y las fallas de WiFi, resueltos desde la App.",
       "secciones": [
-        ["Contexto y problema", ["El viaje de la boleta concentra el 33,4 % de las sesiones de la App. En WiFi Hogar, las fallas técnicas terminan en llamadas al canal asistido."]],
-        ["Mi rol y qué hice", [
-          "Boleta IA: diseñé la experiencia de agentes de IA integrados al viaje de la boleta, con interacciones de 1 toque: explicación de cargos, impugnación de servicios VAS/OTT, desglose de prorrateo, conciliación de pagos (BancoEstado/Servipag) y retención. Son 4 MVP.",
-          "Beegol (WiFi Hogar): lideré el discovery del centro de comando y co-diseñé flujos de autorreparación (self-healing) y alertas zonales predictivas por clima o avería, con una evolución MVP → MLP → FULL.",
-          "Dinámicas de co-creación (Crazy 8's, Solution Sketches, Dual Track) con negocio, TI y soporte asistido."
-        ]],
-        ["Proceso y evidencia", ["Encuesta in-app (N=100) · benchmark internacional · prompts estructurados en IA para sintetizar tickets y literales."]]
+        [
+          "Contexto y problema",
+          [
+            "El viaje de la boleta concentra el 33,4 % de las sesiones de la App. En WiFi Hogar, las fallas técnicas terminan en llamadas al canal asistido."
+          ]
+        ],
+        [
+          "Mi rol y qué hice",
+          [
+            "Boleta IA: diseñé la experiencia de agentes de IA integrados al viaje de la boleta, con interacciones de 1 toque: explicación de cargos, impugnación de servicios VAS/OTT, desglose de prorrateo, conciliación de pagos (BancoEstado/Servipag) y retención. Son 4 MVP.",
+            "Beegol (WiFi Hogar): lideré el discovery del centro de comando y co-diseñé flujos de autorreparación (self-healing) y alertas zonales predictivas por clima o avería, con una evolución MVP → MLP → FULL.",
+            "Dinámicas de co-creación (Crazy 8's, Solution Sketches, Dual Track) con negocio, TI y soporte asistido."
+          ]
+        ],
+        [
+          "Proceso y evidencia",
+          [
+            "Encuesta in-app (N=100) · benchmark internacional · prompts estructurados en IA para sintetizar tickets y literales."
+          ]
+        ]
       ],
       "metricas": [
-        {"valor": "33,4 %", "descripcion": "de las sesiones de la App entran al viaje de la boleta", "tipo": "investigacion", "tarjeta": true},
-        {"valor": "44 %", "descripcion": "revisa la boleta más de una vez antes de pagar", "tipo": "investigacion"},
-        {"valor": "72,9 %", "descripcion": "de utilidad percibida en las alertas zonales (encuesta in-app, N=100)", "tipo": "investigacion", "tarjeta": true},
-        {"valor": "52,9 %", "descripcion": "prioriza la optimización por equipo (encuesta in-app, N=100)", "tipo": "investigacion"}
+        {
+          "valor": "33,4 %",
+          "descripcion": "de las sesiones de la App entran al viaje de la boleta",
+          "tipo": "investigacion",
+          "tarjeta": true
+        },
+        {
+          "valor": "44 %",
+          "descripcion": "revisa la boleta más de una vez antes de pagar",
+          "tipo": "investigacion"
+        },
+        {
+          "valor": "72,9 %",
+          "descripcion": "de utilidad percibida en las alertas zonales (encuesta in-app, N=100)",
+          "tipo": "investigacion",
+          "tarjeta": true
+        },
+        {
+          "valor": "52,9 %",
+          "descripcion": "prioriza la optimización por equipo (encuesta in-app, N=100)",
+          "tipo": "investigacion"
+        }
       ],
       "aprendizaje": [
         "Boleta IA: fue mi primer contexto de IA dentro de la App, y entendí que no todo se resuelve con un chat: se resuelve dando contexto a la necesidad del usuario.",
@@ -68,16 +134,47 @@
       "titulo": "Amida: picking digital en tienda, diseñado con quienes preparan los pedidos",
       "problema": "Preparar pedidos online en tienda con listados impresos que casi nadie usaba.",
       "secciones": [
-        ["Contexto y problema", ["El picking y la preparación de pedidos en tienda dependían de un listado impreso."]],
-        ["Mi rol y qué hice", ["Lideré la creación y la validación etnográfica in situ del sistema digital de picking (App y Web), incluido el flujo de sustitución consensuada con el cliente."]],
-        ["Proceso y evidencia", ["Etnografía en tienda con 120 usuarios · prueba de usabilidad."]]
+        [
+          "Contexto y problema",
+          [
+            "El picking y la preparación de pedidos en tienda dependían de un listado impreso."
+          ]
+        ],
+        [
+          "Mi rol y qué hice",
+          [
+            "Lideré la creación y la validación etnográfica in situ del sistema digital de picking (App y Web), incluido el flujo de sustitución consensuada con el cliente."
+          ]
+        ],
+        [
+          "Proceso y evidencia",
+          [
+            "Etnografía en tienda con 120 usuarios · prueba de usabilidad."
+          ]
+        ]
       ],
       "metricas": [
-        {"valor": "85 %", "descripcion": "de adopción del sistema", "tipo": "medido", "tarjeta": true},
-        {"valor": "77 %", "descripcion": "no usaba el listado impreso ABC", "tipo": "investigacion", "tarjeta": true},
-        {"valor": "0 errores · 23 s · 10/10", "descripcion": "en la prueba de usabilidad (errores, tiempo de tarea, satisfacción)", "tipo": "investigacion"}
+        {
+          "valor": "85 %",
+          "descripcion": "de adopción del sistema",
+          "tipo": "medido",
+          "tarjeta": true
+        },
+        {
+          "valor": "77 %",
+          "descripcion": "no usaba el listado impreso ABC",
+          "tipo": "investigacion",
+          "tarjeta": true
+        },
+        {
+          "valor": "0 errores · 23 s · 10/10",
+          "descripcion": "en la prueba de usabilidad (errores, tiempo de tarea, satisfacción)",
+          "tipo": "investigacion"
+        }
       ],
-      "aprendizaje": ["Un flujo diseñado en escritorio falla si no se prueba en el contexto real de la tienda; observar a los pickers trabajar bajo presión cambió la prioridad de las pantallas."]
+      "aprendizaje": [
+        "Un flujo diseñado en escritorio falla si no se prueba en el contexto real de la tienda; observar a los pickers trabajar bajo presión cambió la prioridad de las pantallas."
+      ]
     },
     {
       "id": "metodo-ia",
@@ -91,26 +188,64 @@
         "fallo": "La lógica de negocio quedó sin gobernar, algunas decisiones se resolvieron en silencio y el alcance creció antes de validar."
       },
       "secciones": [
-        ["Contexto", ["Dos proyectos propios de diciembre de 2026. Los usé para probar un método: dirigir agentes de IA desde el brief hasta el código, con puntos de control. No es un caso de resultados."]],
-        ["Qué hice yo", [
-          "Encaja (recomendador de domótica para Chile): definí el problema, las etapas y los principios, el brief con 12 historias de usuario en Gherkin, la marca y las decisiones con fecha, y encargué una auditoría de mi propio discovery.",
-          "Academia (curso de IA aplicada a Product Design): definí el orden del trabajo, pausé para armar el design system antes del mobile, escribí los briefs con reglas y tomé las decisiones de accesibilidad."
-        ]],
-        ["Qué hizo la IA", ["Síntesis de discovery (NotebookLM, Claude) y, bajo mi dirección, la construcción de variables, componentes y pantallas en Figma, el código y las pruebas. Yo no escribí el código ni armé los frames."]],
-        ["Qué falló", [
-          "En Encaja, la lógica de negocio quedó sin gobernar: una auditoría encontró 12 brechas entre el discovery y el código.",
-          "Algunas decisiones abiertas se resolvieron en silencio dentro del código o del diseño.",
-          "El alcance creció sin control: 48 pantallas antes de validar nada con usuarios.",
-          "En la Academia, la PR de accesibilidad quedó sin fusionar mientras se publicaba otra encima."
-        ], "lista"],
-        ["Qué cambié", ["Gobernar también las reglas, no solo los píxeles; bloquear el trabajo mientras haya decisiones abiertas; verificar del código hacia atrás contra las historias; y separar prototipo de producción. Este portafolio se está haciendo con ese método."]]
+        [
+          "Contexto",
+          [
+            "Dos proyectos propios de diciembre de 2026. Los usé para probar un método: dirigir agentes de IA desde el brief hasta el código, con puntos de control. No es un caso de resultados."
+          ]
+        ],
+        [
+          "Qué hice yo",
+          [
+            "Encaja (recomendador de domótica para Chile): definí el problema, las etapas y los principios, el brief con 12 historias de usuario en Gherkin, la marca y las decisiones con fecha, y encargué una auditoría de mi propio discovery.",
+            "Academia (curso de IA aplicada a Product Design): definí el orden del trabajo, pausé para armar el design system antes del mobile, escribí los briefs con reglas y tomé las decisiones de accesibilidad."
+          ]
+        ],
+        [
+          "Qué hizo la IA",
+          [
+            "Síntesis de discovery (NotebookLM, Claude) y, bajo mi dirección, la construcción de variables, componentes y pantallas en Figma, el código y las pruebas. Yo no escribí el código ni armé los frames."
+          ]
+        ],
+        [
+          "Qué falló",
+          [
+            "En Encaja, la lógica de negocio quedó sin gobernar: una auditoría encontró 12 brechas entre el discovery y el código.",
+            "Algunas decisiones abiertas se resolvieron en silencio dentro del código o del diseño.",
+            "El alcance creció sin control: 48 pantallas antes de validar nada con usuarios.",
+            "En la Academia, la PR de accesibilidad quedó sin fusionar mientras se publicaba otra encima."
+          ],
+          "lista"
+        ],
+        [
+          "Qué cambié",
+          [
+            "Gobernar también las reglas, no solo los píxeles; bloquear el trabajo mientras haya decisiones abiertas; verificar del código hacia atrás contra las historias; y separar prototipo de producción. Este portafolio se está haciendo con ese método."
+          ]
+        ]
       ],
       "metricas": [],
       "enlaces": [
-        ["Encaja · repositorio", "https://github.com/sergio-gonzalez-v/encaja"],
-        ["Encaja · Figma", "https://www.figma.com/design/nHFzBFj7T6sm9WXpGPbNaH/proyecto-domotica?node-id=55-8209"],
-        ["Academia · sitio publicado", "https://sergio-gonzalez-v.github.io/aifirst-productdesignacademy/#/inicio"],
-        ["Academia · Figma", "https://www.figma.com/design/rqExarLVbl3VTIBRKsi1y4/Curso-IA?node-id=28-7274"]
+        [
+          "Encaja · repositorio",
+          "https://github.com/sergio-gonzalez-v/encaja"
+        ],
+        [
+          "Encaja · sitio publicado",
+          "https://sergio-gonzalez-v.github.io/encaja/#/"
+        ],
+        [
+          "Encaja · Figma",
+          "https://www.figma.com/design/nHFzBFj7T6sm9WXpGPbNaH/proyecto-domotica?node-id=55-8209"
+        ],
+        [
+          "Academia · sitio publicado",
+          "https://sergio-gonzalez-v.github.io/aifirst-productdesignacademy/#/inicio"
+        ],
+        [
+          "Academia · Figma",
+          "https://www.figma.com/design/rqExarLVbl3VTIBRKsi1y4/Curso-IA?node-id=28-7274"
+        ]
       ],
       "capturas": []
     },
@@ -120,11 +255,30 @@
       "empresa_periodo": "Entel · 2022–2025",
       "titulo": "Personalización de la App y rediseño del Home Entel.cl",
       "subtitulo": "Lead UX / Product Designer",
-      "secciones": [["Resumen", ["Encuesta, workshop de co-creación (Crazy 8's) y benchmark de 9 referentes para rediseñar el Home y los viajes convergentes Móvil + Hogar."]]],
+      "secciones": [
+        [
+          "Resumen",
+          [
+            "Encuesta, workshop de co-creación (Crazy 8's) y benchmark de 9 referentes para rediseñar el Home y los viajes convergentes Móvil + Hogar."
+          ]
+        ]
+      ],
       "metricas": [
-        {"valor": "66 %", "descripcion": "pide personalización (N=854)", "tipo": "investigacion"},
-        {"valor": "65 %", "descripcion": "usa la App a diario o semanalmente (N=854)", "tipo": "investigacion"},
-        {"valor": "3,8 → 4,5", "descripcion": "puntuación de experiencia del cliente en 6 meses (escala de 5)", "tipo": "medido"}
+        {
+          "valor": "66 %",
+          "descripcion": "pide personalización (N=854)",
+          "tipo": "investigacion"
+        },
+        {
+          "valor": "65 %",
+          "descripcion": "usa la App a diario o semanalmente (N=854)",
+          "tipo": "investigacion"
+        },
+        {
+          "valor": "3,8 → 4,5",
+          "descripcion": "puntuación de experiencia del cliente en 6 meses (escala de 5)",
+          "tipo": "medido"
+        }
       ]
     },
     {
@@ -133,11 +287,30 @@
       "empresa_periodo": "Walmart Chile · 2011–2020",
       "titulo": "Supermercado on-demand: promesa de 60 min (pickup) y 90 min (delivery)",
       "subtitulo": "UX/UI Designer & Product Manager Digital",
-      "secciones": [["Resumen", ["Business Model Canvas, Service Blueprint y tarjetas Strategyzer para diseñar el servicio on-demand."]]],
+      "secciones": [
+        [
+          "Resumen",
+          [
+            "Business Model Canvas, Service Blueprint y tarjetas Strategyzer para diseñar el servicio on-demand."
+          ]
+        ]
+      ],
       "metricas": [
-        {"valor": "96,1 %", "descripcion": "de las entregas en menos de 5 minutos desde que el cliente llega al punto de retiro", "tipo": "medido"},
-        {"valor": "97,0 %", "descripcion": "de completitud de pedidos", "tipo": "medido"},
-        {"valor": "NPS 61,1", "descripcion": "satisfacción de clientes", "tipo": "medido"}
+        {
+          "valor": "96,1 %",
+          "descripcion": "de las entregas en menos de 5 minutos desde que el cliente llega al punto de retiro",
+          "tipo": "medido"
+        },
+        {
+          "valor": "97,0 %",
+          "descripcion": "de completitud de pedidos",
+          "tipo": "medido"
+        },
+        {
+          "valor": "NPS 61,1",
+          "descripcion": "satisfacción de clientes",
+          "tipo": "medido"
+        }
       ]
     },
     {
@@ -146,42 +319,123 @@
       "empresa_periodo": "Fazil (Tottus / Grupo Falabella) · 2020–2021",
       "titulo": "App Fazil: e-commerce on-demand multitienda",
       "subtitulo": "Diseñador UX Senior",
-      "secciones": [["Resumen", ["Viaje mobile completo con checkout multitienda (Tottus, Sodimac), integración de 2 plataformas de pago y navegación por pasillos."]]],
+      "secciones": [
+        [
+          "Resumen",
+          [
+            "Viaje mobile completo con checkout multitienda (Tottus, Sodimac), integración de 2 plataformas de pago y navegación por pasillos."
+          ]
+        ]
+      ],
       "metricas": [
-        {"valor": "−15 %", "descripcion": "tiempo de checkout", "tipo": "medido"},
-        {"valor": "+12 %", "descripcion": "tasa de conversión", "tipo": "medido"},
-        {"valor": "+18 %", "descripcion": "precisión de entrega", "tipo": "medido"}
+        {
+          "valor": "−15 %",
+          "descripcion": "tiempo de checkout",
+          "tipo": "medido"
+        },
+        {
+          "valor": "+12 %",
+          "descripcion": "tasa de conversión",
+          "tipo": "medido"
+        },
+        {
+          "valor": "+18 %",
+          "descripcion": "precisión de entrega",
+          "tipo": "medido"
+        }
       ]
     }
   ],
   "cv": {
     "perfil": "Product Designer senior con más de 12 años en telecom y retail. Uso IA en mi trabajo de discovery para sintetizar datos y tickets, he diseñado flujos asistidos por IA para Entel y estoy probando un método para dirigir agentes de IA desde el brief hasta el código, incluido lo que no funcionó. Experiencia liderando experiencias digitales end-to-end, Product Discovery continuo y Dual-Track Agile, y en diseño de flujos asistidos por IA para facturación y soporte técnico.",
     "experiencia": [
-      ["Entel", "Ene. 2026 – Nov. 2026", "Senior Product Designer & AI Experience", [
-        "Diseña el ecosistema de experiencia para agentes de IA resolutivos integrados al viaje core (33,4 % de las sesiones de la App). Define interacciones predictivas y de 1 toque (Pills causales, impugnación VAS/OTT y desglose de prorrateo) para reducir las llamadas al canal asistido.",
-        "Lidera el Discovery del centro de comando WiFi Hogar, que aborda el 50,7 % de llamados técnicos que derivan desde la App a un canal asistido. Co-diseña flujos de autorreparación (self-healing) y alertas zonales predictivas, que alcanzan un 72,9 % de utilidad percibida (encuesta in-app, N=100).",
-        "Facilita dinámicas de co-creación (Crazy 8's, Solution Sketches, Dual Track) alineando stakeholders de negocio, TI y soporte asistido bajo métricas de impacto (CES, NPS, Error Rate y FCR)."]],
-      ["Entel", "Mar. 2022 – Dic. 2025", "Lead UX / Product Designer", [
-        "Lidera la visión de diseño de los canales privados B2C (App y Web Clientes), gestionando un equipo de 5 diseñadores y logrando un incremento del 20 % en la retención de usuarios.",
-        "Implementa gobernanza de diseño y pruebas de usabilidad (12 sesiones mensuales), sincronizando audiencias en tiempo real y reduciendo los errores de UI en un 35 %.",
-        "Conduce el benchmark estratégico y el rediseño de arquitectura del Home Entel y viajes convergentes (Móvil + Hogar), elevando la puntuación de experiencia del cliente de 3,8 a 4,5 (escala de 5) en 6 meses."]],
-      ["Multiplica Talent (Entel Chile)", "Mar. 2021 – Feb. 2022", "Diseñador UX/UI Senior", [
-        "Diseña la interfaz end-to-end de la App Entel, gestionando 4 flujos críticos (consulta de saldo, recargas, pago de boletas y Club Entel) bajo metodologías ágiles y Design Thinking.",
-        "Ejecuta 12 sprints de diseño y validación con 30 participantes en pruebas de usabilidad, reduciendo el tiempo de desarrollo en un 25 %, disminuyendo errores de interacción en un 40 % y aumentando la conversión de pagos en un 18 % (+15 puntos NPS)."]],
-      ["Fazil (Tottus / Grupo Falabella)", "Oct. 2020 – Ene. 2021", "Diseñador UX Senior", [
-        "Diseña el viaje e-commerce mobile on-demand completo (Fazil Home), integrando 2 plataformas de pago y reduciendo el tiempo de checkout en un 15 %.",
-        "Implementa el checkout multitienda (Tottus y Sodimac) y la asignación dinámica de direcciones y cobertura, aumentando la tasa de conversión en un 12 % y la precisión de entrega en un 18 %."]],
-      ["Walmart Chile (Lider.cl)", "Oct. 2011 – Sep. 2020", "UX/UI Designer & Product Manager Digital", [
-        "Producto Amida (App & Web): lidera la creación y validación etnográfica in situ (120 usuarios) del sistema digital de picking y preparación de pedidos en tienda, logrando un 85 % de adopción.",
-        "Optimiza los flujos de sustitución asistida y confirmación de compra multicanal, reduciendo en un 30 % la fricción del cliente y disminuyendo en un 25 % los reclamos al Contact Center."]]
+      [
+        "Entel",
+        "Ene. 2026 – Nov. 2026",
+        "Senior Product Designer & AI Experience",
+        [
+          "Diseña el ecosistema de experiencia para agentes de IA resolutivos integrados al viaje core (33,4 % de las sesiones de la App). Define interacciones predictivas y de 1 toque (Pills causales, impugnación VAS/OTT y desglose de prorrateo) para reducir las llamadas al canal asistido.",
+          "Lidera el Discovery del centro de comando WiFi Hogar, que aborda el 50,7 % de llamados técnicos que derivan desde la App a un canal asistido. Co-diseña flujos de autorreparación (self-healing) y alertas zonales predictivas, que alcanzan un 72,9 % de utilidad percibida (encuesta in-app, N=100).",
+          "Facilita dinámicas de co-creación (Crazy 8's, Solution Sketches, Dual Track) alineando stakeholders de negocio, TI y soporte asistido bajo métricas de impacto (CES, NPS, Error Rate y FCR)."
+        ]
+      ],
+      [
+        "Entel",
+        "Mar. 2022 – Dic. 2025",
+        "Lead UX / Product Designer",
+        [
+          "Lidera la visión de diseño de los canales privados B2C (App y Web Clientes), gestionando un equipo de 5 diseñadores y logrando un incremento del 20 % en la retención de usuarios.",
+          "Implementa gobernanza de diseño y pruebas de usabilidad (12 sesiones mensuales), sincronizando audiencias en tiempo real y reduciendo los errores de UI en un 35 %.",
+          "Conduce el benchmark estratégico y el rediseño de arquitectura del Home Entel y viajes convergentes (Móvil + Hogar), elevando la puntuación de experiencia del cliente de 3,8 a 4,5 (escala de 5) en 6 meses."
+        ]
+      ],
+      [
+        "Multiplica Talent (Entel Chile)",
+        "Mar. 2021 – Feb. 2022",
+        "Diseñador UX/UI Senior",
+        [
+          "Diseña la interfaz end-to-end de la App Entel, gestionando 4 flujos críticos (consulta de saldo, recargas, pago de boletas y Club Entel) bajo metodologías ágiles y Design Thinking.",
+          "Ejecuta 12 sprints de diseño y validación con 30 participantes en pruebas de usabilidad, reduciendo el tiempo de desarrollo en un 25 %, disminuyendo errores de interacción en un 40 % y aumentando la conversión de pagos en un 18 % (+15 puntos NPS)."
+        ]
+      ],
+      [
+        "Fazil (Tottus / Grupo Falabella)",
+        "Oct. 2020 – Ene. 2021",
+        "Diseñador UX Senior",
+        [
+          "Diseña el viaje e-commerce mobile on-demand completo (Fazil Home), integrando 2 plataformas de pago y reduciendo el tiempo de checkout en un 15 %.",
+          "Implementa el checkout multitienda (Tottus y Sodimac) y la asignación dinámica de direcciones y cobertura, aumentando la tasa de conversión en un 12 % y la precisión de entrega en un 18 %."
+        ]
+      ],
+      [
+        "Walmart Chile (Lider.cl)",
+        "Oct. 2011 – Sep. 2020",
+        "UX/UI Designer & Product Manager Digital",
+        [
+          "Producto Amida (App & Web): lidera la creación y validación etnográfica in situ (120 usuarios) del sistema digital de picking y preparación de pedidos en tienda, logrando un 85 % de adopción.",
+          "Optimiza los flujos de sustitución asistida y confirmación de compra multicanal, reduciendo en un 30 % la fricción del cliente y disminuyendo en un 25 % los reclamos al Contact Center."
+        ]
+      ]
     ],
-    "competencias": ["Diseño de experiencias con IA", "Prompt & Context Design", "Triangulación de datos"],
-    "herramientas": ["Figma", "FigJam", "Miro", "Gemini / LLMs", "Claude", "Claude Code", "Figma MCP", "NotebookLM", "Jira", "Userberry", "UsabilityHub", "Google Analytics 4", "Firebase", "HTML5", "CSS3"],
+    "competencias": [
+      "Diseño de experiencias con IA",
+      "Prompt & Context Design",
+      "Triangulación de datos"
+    ],
+    "herramientas": [
+      "Figma",
+      "FigJam",
+      "Miro",
+      "Gemini / LLMs",
+      "Claude",
+      "Claude Code",
+      "Figma MCP",
+      "NotebookLM",
+      "Jira",
+      "Userberry",
+      "UsabilityHub",
+      "Google Analytics 4",
+      "Firebase",
+      "HTML5",
+      "CSS3"
+    ],
     "formacion": [
-      ["Diseño Gráfico Profesional", "Instituto Profesional AIEP · 2009 – 2012"],
-      ["Taller Design Sprint & Facilitación", "Puentte Design · 2020"],
-      ["Diplomado Web Manager & Web Design Pro", "Academia Mac CrossMedia · 2013"],
-      ["Mobile Web Application & Estrategia Digital", "TCI · 2013"]
+      [
+        "Diseño Gráfico Profesional",
+        "Instituto Profesional AIEP · 2009 – 2012"
+      ],
+      [
+        "Taller Design Sprint & Facilitación",
+        "Puentte Design · 2020"
+      ],
+      [
+        "Diplomado Web Manager & Web Design Pro",
+        "Academia Mac CrossMedia · 2013"
+      ],
+      [
+        "Mobile Web Application & Estrategia Digital",
+        "TCI · 2013"
+      ]
     ]
   }
 }

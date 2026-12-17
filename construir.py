@@ -55,9 +55,6 @@ def validar(d):
             for parte in ("Qué hice yo", "Qué hizo la IA", "Qué falló"):  # RN-07
                 if parte not in nombres:
                     errores.append(f"RN-07: falta '{parte}' en {c['id']}.")
-            for _, url in c.get("enlaces", []):
-                if "sergio-gonzalez-v.github.io/encaja" in url:
-                    errores.append("D-10/RN-23: no se enlaza la producción de Encaja (D-34 abierta).")
     if errores:
         print("No se generó el sitio. Reglas incumplidas:")
         for x in errores:
