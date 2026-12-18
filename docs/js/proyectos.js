@@ -430,7 +430,10 @@ window.PROYECTOS = [
           </ul>
         </div>
       </div>`,
-    herramientas: ["NotebookLM", "Claude", "Gemini", "Figma MCP", "Google Sites", "GitHub MCP / Pull Requests", "Markdown"]
+    herramientas: ["NotebookLM", "Claude", "Gemini", "Figma MCP", "Google Sites", "GitHub MCP / Pull Requests", "Markdown"],
+    enlaces: [
+      { texto: "Ver la academia publicada", url: "https://sergio-gonzalez-v.github.io/aifirst-productdesignacademy/#/inicio" }
+    ]
   }
 ];
 
