@@ -1,13 +1,16 @@
-# Portafolio · Sergio González Valenzuela
+# Portafolio · Sergio González Valenzuela (v2)
 
-Sitio estático. Se publica con GitHub Pages desde la carpeta `docs/` de la rama `main`.
+Sitio estático en HTML, CSS y JavaScript, sin dependencias ni paso de build. Se publica con GitHub Pages desde la carpeta `docs/` de la rama `main`.
 
-- `datos/sitio.json`: fuente única de contenido (casos y CV).
-- `fuente/`: CSS (tokens + sitio), JS del tema y la fuente Inter (SIL OFL 1.1, ver `fuente/fuentes/LICENSE.txt`).
-- `construir.py`: valida el contenido y genera `docs/`. Sin dependencias.
+- `docs/index.html`: página única (hero, casos destacados, grilla filtrable, experiencia y contacto).
+- `docs/js/proyectos.js`: contenido de los 10 casos. Para editar un texto, se cambia solo este archivo.
+- `docs/js/app.js`: tema claro/oscuro, filtros y ficha de cada caso (`#caso/<id>`) con navegación Anterior / Siguiente.
+- `docs/css/styles.css`: tokens, temas, layout responsive, micro-interacciones e impresión del CV.
+
+Vista previa local:
 
 ```
-python3 construir.py
+python3 -m http.server 8080 --directory docs
 ```
 
-Vista previa local: servir la carpeta padre de `docs/` bajo `/portafolio/` (el 404 usa esa ruta).
+La versión 1 (prototipo con build en Python) queda en el historial de git.
