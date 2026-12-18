@@ -1,0 +1,45 @@
+CÓMO SUBIR LA V2 A MANO (github.com/sergio-gonzalez-v/portafolio)
+====================================================================
+Este archivo es solo una guía: NO lo subas.
+
+1) BORRAR en GitHub los archivos de la v1 que ya no se usan
+   (en cada uno: abrir el archivo > menú "..." > Delete file > Commit changes)
+
+   construir.py
+   datos/sitio.json
+   fuente/css/sitio.css
+   fuente/css/tokens.css
+   fuente/fuentes/InterVariable.woff2
+   fuente/fuentes/LICENSE.txt
+   fuente/js/tema.js
+   docs/casos/amida/index.html
+   docs/casos/contactabilidad-siebel/index.html
+   docs/casos/entel-autoservicio-ia/index.html
+   docs/casos/fazil/index.html
+   docs/casos/metodo-ia/index.html
+   docs/casos/ondemand-walmart/index.html
+   docs/casos/personalizacion-entel/index.html
+   docs/cv/index.html
+   docs/css/sitio.css
+   docs/css/tokens.css
+   docs/fuentes/InterVariable.woff2
+   docs/fuentes/LICENSE.txt
+   docs/js/tema.js
+
+   (Si no los borras, el sitio igual funciona: la v2 no los usa.
+    Pero quedan como basura en el repo y siguen accesibles por URL.)
+
+2) SUBIR los archivos nuevos
+   En la página del repo: Add file > Upload files.
+   Arrastra DESDE ESTA CARPETA (no la carpeta misma, su contenido):
+     - README.md
+     - la carpeta docs  (GitHub respeta las subcarpetas docs/css y docs/js)
+   Reemplaza los que ya existen (index.html, 404.html, favicon.svg, README.md).
+   Mensaje sugerido: "Publica la versión 2 del portafolio" > Commit changes.
+
+   .gitignore y docs/.nojekyll ya existen en GitHub y no cambiaron:
+   no hace falta subirlos (Finder además los oculta).
+
+3) VERIFICAR
+   En 1 a 2 minutos: https://sergio-gonzalez-v.github.io/portafolio/
+   Si sigue la v1, recarga sin caché (Cmd+Shift+R).
