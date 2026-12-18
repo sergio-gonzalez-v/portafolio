@@ -44,7 +44,7 @@
 
   function caseButton(p) {
     return '<button type="button" class="card__link" data-case="' + esc(p.id) + '" aria-haspopup="dialog">' +
-      'Ver caso<span class="visually-hidden">: ' + esc(p.titulo) + '</span> <span class="card__arrow" aria-hidden="true">→</span></button>';
+      'Ir al caso<span class="visually-hidden">: ' + esc(p.titulo) + '</span> <span class="card__arrow" aria-hidden="true">→</span></button>';
   }
 
   /* ---------- Tema ---------- */

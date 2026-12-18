@@ -106,7 +106,7 @@ window.PROYECTOS = [
     subtitulo: "Sistema digital de picking, completitud y estandarización (App & Web)",
     empresa: "Walmart Chile (Lider.cl)",
     canal: "App & Web operativas",
-    periodo: "Oct. 2011 – Sep. 2020",
+    periodo: "Ene. – Dic. 2019",
     categoria: "retail",
     destacado: true,
     resumen: "Sistema digital de picking co-creado en terreno con 120 colaboradores de tienda.",
@@ -378,8 +378,8 @@ window.PROYECTOS = [
       </div>`,
     herramientas: ["Claude", "Claude Code", "NotebookLM", "Gemini", "Figma", "Business Model Canvas", "Gherkin", "GitHub Pages"],
     enlaces: [
-      { texto: "Ver el prototipo publicado", url: "https://sergio-gonzalez-v.github.io/encaja/#/" },
-      { texto: "Ver el repositorio", url: "https://github.com/sergio-gonzalez-v/encaja" }
+      { texto: "Ir al prototipo publicado", url: "https://sergio-gonzalez-v.github.io/encaja/#/" },
+      { texto: "Ir al repositorio", url: "https://github.com/sergio-gonzalez-v/encaja" }
     ]
   },
   {
@@ -432,7 +432,7 @@ window.PROYECTOS = [
       </div>`,
     herramientas: ["NotebookLM", "Claude", "Gemini", "Figma MCP", "Google Sites", "GitHub MCP / Pull Requests", "Markdown"],
     enlaces: [
-      { texto: "Ver la academia publicada", url: "https://sergio-gonzalez-v.github.io/aifirst-productdesignacademy/#/inicio" }
+      { texto: "Ir a la academia publicada", url: "https://sergio-gonzalez-v.github.io/aifirst-productdesignacademy/#/inicio" }
     ]
   }
 ];
